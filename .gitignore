@@ -1,0 +1,5 @@
+/target/
+/fixtures-private/
+*.AppImage
+*.bak
+/dist/

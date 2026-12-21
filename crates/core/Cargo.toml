@@ -1,0 +1,33 @@
+[package]
+name = "steamshelve-core"
+version.workspace = true
+edition.workspace = true
+publish.workspace = true
+license.workspace = true
+repository.workspace = true
+
+[dependencies]
+age = { version = "0.12", default-features = false }
+crc32fast = "1"
+dirs = "7"
+dunce = "1"
+jiff = "0.2"
+keyvalues-parser = "0.2"
+pelite = "0.10"
+serde = { version = "1", features = ["derive"] }
+serde-saphyr = "2"
+serde_json = "1"
+sha2 = "0.11"
+sysinfo = { version = "0.39", default-features = false, features = ["system"] }
+tempfile = "3"
+thiserror = "2"
+toml = "1"
+ureq = { version = "3", features = ["json"] }
+zip = { version = "9", default-features = false, features = ["deflate-flate2-zlib-rs"] }
+
+[target.'cfg(windows)'.dependencies]
+winreg = "0.56"
+winsafe = { version = "0.0.27", features = ["kernel"] }
+
+[lints]
+workspace = true

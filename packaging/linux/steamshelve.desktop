@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Name=SteamShelve
+Comment=Add games to Steam as non-Steam shortcuts
+Exec=steamshelve
+Icon=steamshelve
+Categories=Game;Utility;
+Terminal=false
+StartupWMClass=steamshelve
